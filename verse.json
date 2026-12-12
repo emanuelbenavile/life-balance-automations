@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T02:28:40.287Z",
-  "day": 344,
-  "votdUrl": "https://www.bible.com/verse-of-the-day?day=344",
-  "text": "Everyone who does evil hates the light, and will not come into the light for fear that their deeds will be exposed. But whoever lives by the truth comes into the light, so that it may be seen plainly that what they have done has been done in the sight of God.",
-  "reference": "John 3:20-21",
-  "image": null,
+  "updatedAt": "2026-12-12T02:19:51.423Z",
+  "day": 345,
+  "votdUrl": "https://www.bible.com/verse-of-the-day?day=345",
+  "text": "Now faith is confidence in what we hope for and assurance about what we do not see.",
+  "reference": "Hebrews 11:1",
+  "image": "https://imageproxy.youversionapi.com/640x640/https://s3.amazonaws.com/static-youversionapi-com/images/base/91945/1280x1280.jpg",
   "version": "NIV",
-  "source": "ourmanna"
+  "source": "fallback"
 }
